@@ -5,8 +5,10 @@
 def get_response(user_input):
     user_input = user_input.lower()
 
-    if "hello" in user_input or "hi" in user_input:
+    if "hi" in user_input or "hello" in user_input:
         return "Hi! How can I help you today?"
+    elif "help" in user_input or "what can you do" in user_input:
+        return "I can chat with you, tell about Python, and tell my name. Type 'your name' or 'python' to try!"
     elif "how are you" in user_input:
         return "I'm doing great, thanks for asking! How about you?"
     elif "your name" in user_input:
